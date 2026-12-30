@@ -1,967 +1,651 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Syed Muhammad Ali Gilani, Electrical Engineer specializing in Electronics, Embedded Systems, Power and Automation.">
+  <title>Syed Muhammad Ali Gilani | Electrical Engineer</title>
 
-
-<title>Syed Muhammad Ali Gilani | Electrical Engineer</title>
-
-<meta name="description" content="Portfolio of Syed Muhammad Ali Gilani, Electrical Engineer specializing in Electronics, Embedded Systems, Power Systems and Automation.">
-
-<style>
+  <style>
     * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        scroll-behavior: smooth;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
     }
 
     body {
-        font-family: Arial, Helvetica, sans-serif;
-        background: #0b1120;
-        color: #e5e7eb;
-        line-height: 1.7;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
     }
 
     a {
-        text-decoration: none;
-        color: inherit;
+      text-decoration: none;
+      color: inherit;
     }
 
-    .container {
-        width: min(1100px, 90%);
-        margin: auto;
+    header {
+      background: #111827;
+      border-bottom: 1px solid #1f2937;
+      position: sticky;
+      top: 0;
+      z-index: 100;
     }
 
     nav {
-        position: sticky;
-        top: 0;
-        z-index: 1000;
-        background: rgba(11, 17, 32, 0.97);
-        border-bottom: 1px solid #1f2937;
-        backdrop-filter: blur(10px);
-    }
-
-    .nav-container {
-        min-height: 70px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 25px;
+      max-width: 1150px;
+      margin: auto;
+      padding: 18px 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
     }
 
     .logo {
-        font-size: 19px;
-        font-weight: 700;
-        color: #ffffff;
-        white-space: nowrap;
+      font-size: 20px;
+      font-weight: bold;
+      color: #60a5fa;
     }
 
-    .logo span,
-    .blue {
-        color: #60a5fa;
+    nav ul {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+      flex-wrap: wrap;
     }
 
-    .nav-links {
-        display: flex;
-        gap: 20px;
-        list-style: none;
+    nav ul a {
+      color: #cbd5e1;
+      font-size: 14px;
+      transition: 0.3s;
     }
 
-    .nav-links a {
-        color: #cbd5e1;
-        font-size: 14px;
-        transition: 0.3s;
+    nav ul a:hover {
+      color: #60a5fa;
     }
 
-    .nav-links a:hover {
-        color: #60a5fa;
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 25px;
     }
 
     .hero {
-        min-height: 88vh;
-        display: flex;
-        align-items: center;
-        padding: 90px 0;
+      min-height: 480px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
     }
 
     .hero-content {
-        max-width: 900px;
-    }
-.hero-photo {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #60a5fa;
-    margin-bottom: 25px;
-}
-    .badge {
-        display: inline-block;
-        padding: 7px 14px;
-        border: 1px solid #334155;
-        border-radius: 30px;
-        color: #93c5fd;
-        background: #111827;
-        font-size: 13px;
-        margin-bottom: 25px;
+      max-width: 850px;
     }
 
     .hero h1 {
-        font-size: clamp(42px, 7vw, 76px);
-        line-height: 1.05;
-        color: #ffffff;
-        margin-bottom: 20px;
+      font-size: 42px;
+      color: #ffffff;
+      margin-bottom: 12px;
     }
 
     .hero h2 {
-        font-size: clamp(20px, 3vw, 30px);
-        font-weight: 500;
-        color: #cbd5e1;
-        margin-bottom: 25px;
+      color: #60a5fa;
+      font-size: 23px;
+      margin-bottom: 20px;
     }
 
     .hero p {
-        max-width: 800px;
-        font-size: 17px;
-        color: #94a3b8;
-        margin-bottom: 35px;
+      color: #94a3b8;
+      max-width: 750px;
+      margin: auto;
+      font-size: 16px;
     }
 
     .buttons {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 14px;
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
     }
 
     .btn {
-        display: inline-block;
-        padding: 12px 22px;
-        border-radius: 8px;
-        font-weight: 600;
-        font-size: 14px;
-        border: 1px solid #334155;
-        transition: 0.3s;
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 7px;
+      font-weight: bold;
+      font-size: 14px;
+      transition: 0.3s;
     }
 
     .btn-primary {
-        background: #2563eb;
-        color: white;
-        border-color: #2563eb;
+      background: #2563eb;
+      color: white;
     }
 
     .btn-primary:hover {
-        background: #1d4ed8;
+      background: #1d4ed8;
+      transform: translateY(-2px);
     }
 
     .btn-secondary {
-        color: #cbd5e1;
-        background: #111827;
+      border: 1px solid #60a5fa;
+      color: #60a5fa;
     }
 
     .btn-secondary:hover {
-        border-color: #60a5fa;
-        color: #60a5fa;
+      background: #1e293b;
+      transform: translateY(-2px);
     }
 
     section {
-        padding: 90px 0;
-        border-top: 1px solid #1f2937;
+      border-bottom: 1px solid #1f2937;
     }
 
     .section-title {
-        margin-bottom: 45px;
+      color: #60a5fa;
+      font-size: 28px;
+      margin-bottom: 25px;
+      text-align: center;
     }
 
-    .section-title small {
-        color: #60a5fa;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        font-size: 12px;
+    .section-text {
+      color: #cbd5e1;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
     }
 
-    .section-title h2 {
-        color: white;
-        font-size: 38px;
-        margin-top: 8px;
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
     }
 
-    .section-title p {
-        color: #94a3b8;
-        max-width: 750px;
-        margin-top: 10px;
+    .card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      padding: 25px;
+      transition: 0.3s;
     }
 
-    .about-grid {
-        display: grid;
-        grid-template-columns: 1.4fr 0.8fr;
-        gap: 50px;
+    .card:hover {
+      border-color: #60a5fa;
+      transform: translateY(-4px);
     }
 
-    .about-text p {
-        color: #aab6c8;
-        margin-bottom: 18px;
+    .card h3 {
+      color: #ffffff;
+      margin-bottom: 10px;
+      font-size: 19px;
     }
 
-    .quick-info {
-        display: grid;
-        gap: 15px;
+    .card p {
+      color: #94a3b8;
+      font-size: 14px;
     }
 
-    .info-card,
-    .skill-card,
-    .experience-card,
-    .education-card,
-    .contact-card,
-    .project-card,
-    .opportunity-box {
-        background: #111827;
-        border: 1px solid #1f2937;
-        border-radius: 12px;
+    .card ul {
+      padding-left: 20px;
+      color: #94a3b8;
+      font-size: 14px;
     }
 
-    .info-card {
-        padding: 20px;
-    }
-
-    .info-card strong {
-        display: block;
-        color: #ffffff;
-        margin-bottom: 5px;
-    }
-
-    .info-card span {
-        color: #94a3b8;
-        font-size: 14px;
+    .card li {
+      margin-bottom: 6px;
     }
 
     .skills-grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
-    .skill-card {
-        padding: 25px;
+    .skill {
+      background: #111827;
+      border: 1px solid #1f2937;
+      color: #93c5fd;
+      padding: 10px 17px;
+      border-radius: 7px;
+      font-size: 14px;
     }
 
-    .skill-card h3 {
-        color: #ffffff;
-        margin-bottom: 15px;
+    .certificate-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
     }
 
-    .skill-list,
-    .target-list {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 9px;
+    .certificate-card {
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s;
     }
 
-    .skill,
-    .target {
-        padding: 7px 11px;
-        border-radius: 6px;
-        background: #1e293b;
-        color: #cbd5e1;
-        font-size: 13px;
+    .certificate-card:hover {
+      transform: translateY(-5px);
+      border-color: #60a5fa;
     }
 
-    .project-card {
-        padding: 35px;
-        border-radius: 15px;
+    .certificate-image {
+      width: 100%;
+      height: 260px;
+      object-fit: contain;
+      background: #0b1120;
+      padding: 12px;
+      display: block;
     }
 
-    .project-number {
-        color: #60a5fa;
-        font-size: 13px;
-        font-weight: 700;
-        letter-spacing: 2px;
+    .certificate-info {
+      padding: 20px;
     }
 
-    .project-card h3 {
-        font-size: 30px;
-        color: white;
-        margin: 10px 0 5px;
+    .certificate-info h3 {
+      color: #ffffff;
+      font-size: 18px;
+      margin-bottom: 8px;
     }
 
-    .project-type {
-        color: #94a3b8;
-        margin-bottom: 25px;
+    .certificate-info p {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 12px;
     }
 
-    .project-card p {
-        color: #aab6c8;
-        margin-bottom: 20px;
+    .certificate-link {
+      color: #60a5fa;
+      font-weight: bold;
+      font-size: 14px;
     }
 
-    .project-details {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 25px;
-        margin-top: 25px;
+    .certificate-link:hover {
+      color: #93c5fd;
     }
 
-    .project-details h4 {
-        color: white;
-        margin-bottom: 10px;
+    .contact-links {
+      text-align: center;
+      margin-top: 20px;
     }
 
-    .project-details ul,
-    .experience-card ul {
-        padding-left: 20px;
-        color: #aab6c8;
+    .contact-links p {
+      margin-bottom: 12px;
+      color: #cbd5e1;
     }
 
-    .tech {
-        margin-top: 25px;
-        padding-top: 20px;
-        border-top: 1px solid #263449;
-        color: #93c5fd;
-    }
-
-    .timeline {
-        display: grid;
-        gap: 20px;
-    }
-
-    .experience-card {
-        padding: 25px;
-    }
-
-    .experience-card h3 {
-        color: white;
-        font-size: 21px;
-    }
-
-    .experience-card .role {
-        color: #60a5fa;
-        font-size: 14px;
-        margin: 4px 0 12px;
-    }
-
-    .experience-card p {
-        color: #aab6c8;
-    }
-
-    .experience-card ul {
-        margin-top: 10px;
-    }
-
-    .education-card {
-        padding: 30px;
-    }
-
-    .education-card h3 {
-        color: white;
-        font-size: 23px;
-    }
-
-    .education-card .degree {
-        color: #60a5fa;
-        margin: 5px 0;
-    }
-
-    .education-card p {
-        color: #94a3b8;
-    }
-
-    .opportunity-box {
-        padding: 35px;
-        border-radius: 15px;
-    }
-
-    .opportunity-box p {
-        color: #aab6c8;
-        margin-bottom: 20px;
-    }
-
-    .target {
-        padding: 9px 14px;
-        font-size: 14px;
-    }
-
-    .contact-grid {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
-
-    .contact-card {
-        padding: 25px;
-    }
-
-    .contact-card h3 {
-        color: white;
-        margin-bottom: 8px;
-    }
-
-    .contact-card p {
-        color: #94a3b8;
-        font-size: 14px;
-    }
-
-    .contact-card a {
-        color: #60a5fa;
+    .contact-links a {
+      color: #60a5fa;
     }
 
     footer {
-        padding: 35px 0;
-        border-top: 1px solid #1f2937;
-        text-align: center;
-        color: #64748b;
-        font-size: 13px;
+      text-align: center;
+      padding: 25px;
+      color: #64748b;
+      font-size: 13px;
+      background: #111827;
     }
 
     @media (max-width: 800px) {
-        .nav-container {
-            min-height: auto;
-            padding: 15px 0;
-        }
+      nav {
+        justify-content: center;
+      }
 
-        .logo {
-            font-size: 16px;
-        }
+      nav ul {
+        justify-content: center;
+      }
 
-        .nav-links {
-            display: none;
-        }
+      .hero h1 {
+        font-size: 32px;
+      }
 
-        .hero {
-            min-height: auto;
-            padding: 75px 0;
-        }
+      .grid,
+      .certificate-grid {
+        grid-template-columns: 1fr;
+      }
 
-        .about-grid,
-        .skills-grid,
-        .project-details,
-        .contact-grid {
-            grid-template-columns: 1fr;
-        }
-
-        section {
-            padding: 65px 0;
-        }
-
-        .section-title h2 {
-            font-size: 30px;
-        }
-
-        .project-card {
-            padding: 25px;
-        }
+      .container {
+        padding: 45px 20px;
+      }
     }
-</style>
-
-
+  </style>
 </head>
 
 <body>
 
-<nav>
-    <div class="container nav-container">
+  <!-- Navigation -->
+  <header>
+    <nav>
+      <div class="logo">Ali Gilani</div>
 
-
-    <a href="#" class="logo">
-        Syed Muhammad Ali Gilani
-    </a>
-
-    <ul class="nav-links">
+      <ul>
+        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certificates</a></li>
         <li><a href="#contact">Contact</a></li>
-    </ul>
+      </ul>
+    </nav>
+  </header>
 
-</div>
+  <!-- Hero -->
+  <section id="home">
+    <div class="container hero">
+      <div class="hero-content">
+        <h1>Syed Muhammad Ali Gilani</h1>
 
-
-</nav>
-
-<main>
-
-<section class="hero">
-    <div class="container">
-        <div class="hero-content">
-<img src="profile.jpg.png" alt="Syed Muhammad Ali Gilani" class="hero-photo">
-
-        <div class="badge">
-    PEC REGISTERED ENGINEER • OPEN TO ENGINEERING OPPORTUNITIES
-</div>
-
-        <h1>
-            Syed Muhammad<br>
-            <span class="blue">Ali Gilani</span>
-        </h1>
-
-        <h2>
-            Electrical Engineer | Electronics & Embedded Systems | Power & Automation
-        </h2>
+        <h2>Electrical Engineer | Electronics & Embedded Systems</h2>
 
         <p>
-            Electrical Engineering graduate specializing in Electronics,
-            with engineering exposure in power systems, high-voltage
-            equipment, transformer testing and diagnostics, embedded
-            systems, robotics, and automation.
+          Electrical Engineering graduate with a specialization in Electronics,
+          interested in embedded systems, power systems, automation and
+          technology-driven solutions. Eager to apply academic knowledge,
+          develop practical skills and contribute to engineering projects.
         </p>
 
         <div class="buttons">
-            <a href="#projects" class="btn btn-primary">
-                View My Projects
+          <a href="#projects" class="btn btn-primary">
+            View My Projects
+          </a>
+
+          <a href="#contact" class="btn btn-secondary">
+            Contact Me
+          </a>
+
+          <a href="Syed-Muhammad-Ali-Gilani-Electronics-CV.pdf"
+             class="btn btn-secondary"
+             target="_blank"
+             rel="noopener">
+            Download Electronics CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+
+      <p class="section-text">
+        I am an Electrical Engineering graduate from the Federal Urdu
+        University of Arts, Science & Technology (FUUAST), Islamabad,
+        specializing in Electronics. My academic background and practical
+        exposure have introduced me to electrical systems, power generation,
+        testing, embedded systems and engineering applications.
+
+        <br><br>
+
+        I am particularly interested in learning and working in electronics,
+        embedded systems, industrial automation and power-related fields.
+        I aim to strengthen my technical capabilities through practical
+        experience, professional training and continuous learning.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid">
+        <span class="skill">Electrical Engineering Fundamentals</span>
+        <span class="skill">Electronics</span>
+        <span class="skill">Embedded Systems</span>
+        <span class="skill">Arduino</span>
+        <span class="skill">GPS & IMU Integration</span>
+        <span class="skill">Power Systems</span>
+        <span class="skill">Transformer Testing Exposure</span>
+        <span class="skill">Electrical Maintenance Fundamentals</span>
+        <span class="skill">HTML & CSS</span>
+        <span class="skill">Technical Documentation</span>
+        <span class="skill">Microsoft Office</span>
+        <span class="skill">Problem Solving</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Academic Projects</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>GINS Navigation Prototype Vehicle</h3>
+          <p>
+            Developed an academic navigation prototype vehicle as a
+            Final Year Project, exploring the integration of GPS,
+            IMU sensors and Arduino for navigation-related applications.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Electronics & Embedded Systems</h3>
+          <p>
+            Academic work involving electronic components, microcontrollers,
+            circuit concepts and embedded-system applications.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Training & Practical Exposure</h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>132 kV Grid Station</h3>
+          <p>
+            Gained exposure to grid station operations, electrical power
+            equipment, transmission and distribution concepts and
+            substation safety practices.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Transformer Testing & Diagnostics</h3>
+          <p>
+            Acquired introductory practical exposure to transformer
+            testing, inspection and diagnostic procedures.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>32 MW Hydropower Project</h3>
+          <p>
+            Gained exposure to hydropower generation facilities,
+            electrical equipment and power generation concepts.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+
+      <div class="card">
+        <h3>Bachelor of Electrical Engineering</h3>
+        <p>
+          Federal Urdu University of Arts, Science & Technology (FUUAST),
+          Islamabad
+        </p>
+        <p>Specialization: Electronics</p>
+        <p>Graduation Year: 2025</p>
+        <p>CGPA: 3.22 / 4.00</p>
+        <p>PEC Registered</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certifications">
+    <div class="container">
+      <h2 class="section-title">Certificates & Achievements</h2>
+
+      <div class="certificate-grid">
+
+        <!-- Certificate 1 -->
+        <div class="certificate-card">
+          <a href="certificates/picss-youth-convention-2022.jpg.png"
+             target="_blank" rel="noopener">
+            <img
+              src="certificates/picss-youth-convention-2022.jpg.png"
+              alt="PICSS National Youth Convention 2022 Certificate"
+              class="certificate-image">
+          </a>
+
+          <div class="certificate-info">
+            <h3>PICSS National Youth Convention 2022</h3>
+            <p>
+              Pakistan Institute for Conflict and Security Studies (PICSS).
+            </p>
+            <a class="certificate-link"
+               href="certificates/picss-youth-convention-2022.jpg.png"
+               target="_blank" rel="noopener">
+              View Certificate →
             </a>
-<div class="buttons">
+          </div>
+        </div>
 
-    <a href="#projects" class="btn btn-primary">
-        View My Projects
-    </a>
+        <!-- Certificate 2 -->
+        <div class="certificate-card">
+          <a href="certificates/ai-innofest-2025.jpg.jpg"
+             target="_blank" rel="noopener">
+            <img
+              src="certificates/ai-innofest-2025.jpg.jpg"
+              alt="AI InnoFest 2025 Certificate"
+              class="certificate-image">
+          </a>
 
-    <a href="#contact" class="btn btn-secondary">
-        Contact Me
-    </a>
-
-    <a href="Syed-Muhammad-Ali-Gilani-Electronics-CV.pdf"
-       class="btn btn-secondary"
-       target="_blank">
-        Download Electronics CV
-    </a>
-
-</div>
-</a>
+          <div class="certificate-info">
+            <h3>AI InnoFest 2025</h3>
+            <p>
+              Participation in AI InnoFest 2025, Bahria University.
+            </p>
+            <a class="certificate-link"
+               href="certificates/ai-innofest-2025.jpg.jpg"
+               target="_blank" rel="noopener">
+              View Certificate →
             </a>
+          </div>
         </div>
 
+        <!-- Certificate 3 -->
+        <div class="certificate-card">
+          <a href="certificates/youth-robotec-2025.jpg.jpg"
+             target="_blank" rel="noopener">
+            <img
+              src="certificates/youth-robotec-2025.jpg.jpg"
+              alt="Youth RoboTEC 2025 Certificate of Appreciation"
+              class="certificate-image">
+          </a>
+
+          <div class="certificate-info">
+            <h3>Youth RoboTEC 2025</h3>
+            <p>
+              Certificate of Appreciation – Organizer.
+            </p>
+            <a class="certificate-link"
+               href="certificates/youth-robotec-2025.jpg.jpg"
+               target="_blank" rel="noopener">
+              View Certificate →
+            </a>
+          </div>
+        </div>
+
+        <!-- Certificate 4 -->
+        <div class="certificate-card">
+          <a href="certificates/fuuast-students-week-2024.jpg.jpg"
+             target="_blank" rel="noopener">
+            <img
+              src="certificates/fuuast-students-week-2024.jpg.jpg"
+              alt="FUUAST Students Week 2024 Merit Certificate"
+              class="certificate-image">
+          </a>
+
+          <div class="certificate-info">
+            <h3>FUUAST Students Week 2024</h3>
+            <p>
+              Merit Certificate.
+            </p>
+            <a class="certificate-link"
+               href="certificates/fuuast-students-week-2024.jpg.jpg"
+               target="_blank" rel="noopener">
+              View Certificate →
+            </a>
+          </div>
+        </div>
+
+      </div>
     </div>
-</div>
-```
+  </section>
 
-</section>
-
-<section id="about">
+  <!-- Contact -->
+  <section id="contact">
     <div class="container">
+      <h2 class="section-title">Contact Me</h2>
 
+      <p class="section-text">
+        I am open to entry-level engineering opportunities, graduate
+        trainee programmes, internships and professional learning
+        opportunities.
+      </p>
 
-    <div class="section-title">
-        <small>About Me</small>
-        <h2>Engineering Background</h2>
-    </div>
-
-    <div class="about-grid">
-
-        <div class="about-text">
-
-            <p>
-                I am an Electrical Engineering graduate specializing in
-                Electronics, with a strong interest in embedded systems,
-                robotics, industrial automation, power systems, and
-                electrical maintenance.
-            </p>
-
-            <p>
-                During my undergraduate studies, I developed a foundation
-                in electrical and electronic systems and gained engineering
-                exposure through internships involving a 132 kV grid
-                station, transformer testing and diagnostics, and a
-                32 MW hydropower project.
-            </p>
-
-            <p>
-                My final-year project focused on a Global Inertial
-                Navigation System (GINS) prototype vehicle, giving me
-                exposure to embedded systems, navigation concepts,
-                positioning, sensor integration, testing, and
-                hardware/software integration.
-            </p>
-
-            <p>
-                I am seeking entry-level, graduate trainee, engineering
-                trainee, and junior technical opportunities where I can
-                strengthen my practical engineering skills and contribute
-                to real-world projects.
-            </p>
-
-        </div>
-
-        <div class="quick-info">
-
-            <div class="info-card">
-                <strong>Degree</strong>
-                <span>BS Electrical Engineering — Electronics</span>
-            </div>
-
-            <div class="info-card">
-                <strong>CGPA</strong>
-                <span>3.22 / 4.00</span>
-            </div>
-
-            <div class="info-card">
-                <strong>Graduation</strong>
-                <span>2025</span>
-            </div>
-
-            <div class="info-card">
-                <strong>Location</strong>
-                <span>Rawalpindi / Islamabad, Pakistan</span>
-            </div>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-</section>
-
-<section id="skills">
-    <div class="container">
-
-    <div class="section-title">
-        <small>Technical Skills</small>
-        <h2>Engineering Capabilities</h2>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <h3>Electrical & Power</h3>
-
-            <div class="skill-list">
-                <span class="skill">Power Distribution</span>
-                <span class="skill">Power Transmission</span>
-                <span class="skill">High-Voltage Systems</span>
-                <span class="skill">Transformer Testing</span>
-                <span class="skill">Transformer Diagnostics</span>
-                <span class="skill">Electrical Maintenance</span>
-                <span class="skill">Electrical Safety</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <h3>Electronics & Embedded</h3>
-
-            <div class="skill-list">
-                <span class="skill">Circuit Design</span>
-                <span class="skill">Circuit Analysis</span>
-                <span class="skill">Embedded Systems</span>
-                <span class="skill">Microcontrollers</span>
-                <span class="skill">Sensor Integration</span>
-                <span class="skill">Hardware Testing</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <h3>Automation & Robotics</h3>
-
-            <div class="skill-list">
-                <span class="skill">Robotics</span>
-                <span class="skill">Industrial Automation</span>
-                <span class="skill">Control Systems</span>
-                <span class="skill">Arduino</span>
-                <span class="skill">System Testing</span>
-            </div>
-        </div>
-
-        <div class="skill-card">
-            <h3>Software & Tools</h3>
-
-            <div class="skill-list">
-                <span class="skill">Proteus</span>
-                <span class="skill">MATLAB</span>
-                <span class="skill">Arduino IDE</span>
-                <span class="skill">Microsoft Office</span>
-            </div>
-        </div>
-
-    </div>
-
-</div>
-
-
-</section>
-
-<section id="projects">
-    <div class="container">
-
-
-    <div class="section-title">
-        <small>Featured Project</small>
-        <h2>Global Inertial Navigation System</h2>
+      <div class="contact-links">
         <p>
-            Final-year engineering project demonstrating embedded systems,
-            navigation, positioning, and hardware/software integration.
-        </p>
-    </div>
-
-    <div class="project-card">
-
-        <div class="project-number">
-            PROJECT 01
-        </div>
-
-        <h3>
-            GINS Navigation Prototype Vehicle
-        </h3>
-
-        <div class="project-type">
-            Final Year Project
-        </div>
-
-        <p>
-            Developed a prototype vehicle based on the concept of a
-            Global Inertial Navigation System (GINS), combining
-            positioning and inertial navigation concepts for movement
-            tracking and navigation.
-        </p>
-
-        <div class="project-details">
-
-            <div>
-                <h4>Project Focus</h4>
-
-                <ul>
-                    <li>Embedded system development</li>
-                    <li>Navigation concepts</li>
-                    <li>GPS-based positioning</li>
-                    <li>Sensor integration</li>
-                    <li>Hardware/software integration</li>
-                </ul>
-            </div>
-
-            <div>
-                <h4>Engineering Skills</h4>
-
-                <ul>
-                    <li>Microcontroller-based systems</li>
-                    <li>Embedded programming concepts</li>
-                    <li>System testing</li>
-                    <li>Troubleshooting</li>
-                    <li>System behavior analysis</li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="tech">
-            <strong>Focus Areas:</strong>
-            Embedded Systems • GPS • Inertial Navigation •
-            Sensors • Microcontrollers • Robotics
-        </div>
-
-    </div>
-
-</div>
-
-
-</section>
-
-<section id="experience">
-    <div class="container">
-
-
-    <div class="section-title">
-        <small>Engineering Exposure</small>
-        <h2>Internships & Technical Training</h2>
-        <p>
-            Engineering exposure gained through internships and
-            technical environments.
-        </p>
-    </div>
-
-    <div class="timeline">
-
-        <div class="experience-card">
-
-            <h3>132 kV Grid Station</h3>
-
-            <div class="role">
-                Electrical Engineering Internship
-            </div>
-
-            <p>
-                Gained exposure to high-voltage electrical infrastructure,
-                substation equipment, and power distribution operations.
-            </p>
-
-            <ul>
-                <li>High-voltage electrical systems</li>
-                <li>Substation equipment</li>
-                <li>Power distribution systems</li>
-                <li>Electrical safety practices</li>
-            </ul>
-
-        </div>
-
-        <div class="experience-card">
-
-            <h3>Transformer Testing & Diagnostics</h3>
-
-            <div class="role">
-                Electrical Engineering Internship
-            </div>
-
-            <p>
-                Gained exposure to transformer testing, diagnostics,
-                maintenance concepts, and electrical troubleshooting.
-            </p>
-
-            <ul>
-                <li>Transformer testing procedures</li>
-                <li>Transformer diagnostics</li>
-                <li>Electrical testing concepts</li>
-                <li>Maintenance and troubleshooting practices</li>
-            </ul>
-
-        </div>
-
-        <div class="experience-card">
-
-            <h3>32 MW Hydropower Project</h3>
-
-            <div class="role">
-                Electrical Engineering Internship
-            </div>
-
-            <p>
-                Gained exposure to a power-generation environment and
-                electrical infrastructure associated with hydropower.
-            </p>
-
-            <ul>
-                <li>Hydropower generation systems</li>
-                <li>Electrical infrastructure</li>
-                <li>Power generation and distribution</li>
-                <li>Industrial electrical equipment</li>
-            </ul>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-</section>
-
-<section id="education">
-    <div class="container">
-    <div class="section-title">
-        <small>Education</small>
-        <h2>Academic Background</h2>
-    </div>
-
-    <div class="education-card">
-
-        <h3>
-            Federal Urdu University of Arts, Science & Technology
-        </h3>
-
-        <div class="degree">
-            Bachelor of Science in Electrical Engineering —
-            Electronics Specialization
-        </div>
-
-        <p>
-            CGPA: 3.22 / 4.00
+          Email:
+          <a href="mailto:your-email@example.com">
+            your-email@example.com
+          </a>
         </p>
 
         <p>
-            Graduation: 2025
+          LinkedIn:
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+            Visit LinkedIn Profile
+          </a>
         </p>
-
-    </div>
-
-</div>
-
-</section>
-
-<section id="opportunities">
-    <div class="container">
-    <div class="section-title">
-        <small>Career Direction</small>
-        <h2>Open to Opportunities</h2>
-    </div>
-
-    <div class="opportunity-box">
 
         <p>
-            I am actively seeking entry-level and graduate trainee
-            opportunities where I can apply my electrical and electronics
-            engineering foundation while developing strong practical
-            engineering skills.
+          GitHub:
+          <a href="https://github.com/syedmuhammadali-gilani"
+             target="_blank" rel="noopener">
+            Visit GitHub Profile
+          </a>
         </p>
-
-        <div class="target-list">
-
-            <span class="target">Electrical Engineering</span>
-            <span class="target">Electronics Engineering</span>
-            <span class="target">Embedded Systems</span>
-            <span class="target">Industrial Automation</span>
-            <span class="target">Power Systems</span>
-            <span class="target">Electrical Maintenance</span>
-            <span class="target">Robotics</span>
-            <span class="target">Control Systems</span>
-
-        </div>
-
+      </div>
     </div>
+  </section>
 
-
-</div>
-
-</section>
-
-<section id="contact">
-    <div class="container">
-
-
-  <div class="section-title">
-    <small>Contact</small>
-    <h2>Let's Connect</h2>
+  <!-- Footer -->
+  <footer>
     <p>
-        I am open to engineering opportunities, graduate trainee roles,
-        internships, and technical positions.
+      © 2026 Syed Muhammad Ali Gilani. All Rights Reserved.
     </p>
-</div>
+  </footer>
 
-<div class="contact-grid">
-
-    <div class="contact-card">
-        <h3>Email</h3>
-        <p>
-            <a href="mailto:syedmuhammadaligillani111@gmail.com">
-                syedmuhammadaligillani111@gmail.com
-            </a>
-        </p>
-    </div>
-
-    <div class="contact-card">
-        <h3>LinkedIn</h3>
-        <p>
-            <a href="https://www.linkedin.com/in/syed-muhammad-ali-gilani-475158375/" target="_blank">
-                View LinkedIn Profile →
-            </a>
-        </p>
-    </div>
-
-    <div class="contact-card">
-        <h3>Location</h3>
-        <p>
-            Rawalpindi / Islamabad, Pakistan
-        </p>
-    </div>
-
-    <div class="contact-card">
-        <h3>Professional Status</h3>
-        <p>
-            Open to Engineering Opportunities
-        </p>
-    </div>
-
-</div>
-
-</div>
-</section>
+</body>
+</html>
